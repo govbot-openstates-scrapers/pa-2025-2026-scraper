@@ -423,11 +423,11 @@
     "error_count": 3,
     "skipped_count": 0,
     "sample_warnings": [
-      "00:45:36 WARNING openstates: Skipping SB 84 https://www.palegis.us/legislation/bills/2025/sb84, No title found",
-      "01:07:26 WARNING openstates: Skipping SR 360 https://www.palegis.us/legislation/bills/2025/sr360, No title found",
-      "01:18:28 WARNING openstates: Skipping HB 706 https://www.palegis.us/legislation/bills/2025/hb706, No title found"
+      "15:38:34 WARNING openstates: Skipping SB 84 https://www.palegis.us/legislation/bills/2025/sb84, No title found",
+      "15:39:12 WARNING openstates: Skipping SR 360 https://www.palegis.us/legislation/bills/2025/sr360, No title found",
+      "15:39:41 WARNING openstates: Skipping HB 706 https://www.palegis.us/legislation/bills/2025/hb706, No title found"
     ],
     "failure_type": "P1_SHRINKING_OUTPUT",
-    "error_summary": "01:45:02 ERROR openstates: Bill HB 2555 did not scrape due to the page scraping error. Skip "
+    "error_summary": "15:40:56 ERROR openstates: Bill HB 2555 did not scrape due to the page scraping error. Skip "
   }
 }
