@@ -441,5 +441,17 @@
     ],
     "failure_type": "P1_SHRINKING_OUTPUT",
     "error_summary": "12:21:54 ERROR openstates: Bill HR 8 did not scrape due to the page scraping error. Skip "
+  },
+  "2026-12-18": {
+    "warning_count": 5,
+    "error_count": 3,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "11:41:28 WARNING openstates: Skipping HB 323 https://www.palegis.us/legislation/bills/2025/hb323, No title found",
+      "11:52:32 WARNING openstates: Skipping HB 1099 https://www.palegis.us/legislation/bills/2025/hb1099, No title found",
+      "11:58:07 WARNING openstates: Skipping HB 1457 https://www.palegis.us/legislation/bills/2025/hb1457, No title found"
+    ],
+    "failure_type": "P1_SHRINKING_OUTPUT",
+    "error_summary": "12:24:45 ERROR openstates: Bill HR 542 did not scrape due to the page scraping error. Skip "
   }
 }
