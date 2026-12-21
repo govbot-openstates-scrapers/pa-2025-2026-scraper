@@ -477,5 +477,15 @@
     ],
     "failure_type": "P1_SHRINKING_OUTPUT",
     "error_summary": "11:15:04 ERROR openstates: Bill HB 1814 did not scrape due to the page scraping error. Skip "
+  },
+  "2026-12-21": {
+    "warning_count": 1,
+    "error_count": 6,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "13:12:02 WARNING openstates: Skipping HB 2186 https://www.palegis.us/legislation/bills/2025/hb2186, No title found"
+    ],
+    "failure_type": "P1_SHRINKING_OUTPUT",
+    "error_summary": "13:22:44 ERROR openstates: Bill HR 86 did not scrape due to the page scraping error. Skip "
   }
 }
