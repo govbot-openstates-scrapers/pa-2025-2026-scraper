@@ -580,5 +580,17 @@
     ],
     "failure_type": "P1_SHRINKING_OUTPUT",
     "error_summary": "14:18:14 ERROR openstates: Bill HR 448 did not scrape due to the page scraping error. Skip "
+  },
+  "2026-12-30": {
+    "warning_count": 3,
+    "error_count": 6,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "12:26:37 WARNING openstates: Skipping SB 909 https://www.palegis.us/legislation/bills/2025/sb909, No title found",
+      "12:47:42 WARNING openstates: Skipping HB 780 https://www.palegis.us/legislation/bills/2025/hb780, No title found",
+      "13:05:45 WARNING openstates: Skipping HB 1926 https://www.palegis.us/legislation/bills/2025/hb1926, No title found"
+    ],
+    "failure_type": "P1_SHRINKING_OUTPUT",
+    "error_summary": "13:20:23 ERROR openstates: Bill HR 118 did not scrape due to the page scraping error. Skip "
   }
 }
